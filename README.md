@@ -1,5 +1,7 @@
 # WOLSKI — Links
 
+Online su **https://link.wolskidev.it** (GitHub Pages, dominio nel file `CNAME`).
+
 Pagina link con foto 3D a livelli. Solo HTML, CSS e JavaScript: niente npm, niente build.
 
 ```
