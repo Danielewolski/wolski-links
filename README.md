@@ -39,5 +39,5 @@ Se cambi le immagini in `assets/` va rigenerato anche `inline-assets.js`.
 
 ## Pubblicarla
 
-Carica `index.html`, `style.css`, `script.js` e la cartella `assets/` su un hosting statico qualsiasi: Netlify Drop, GitHub Pages, Cloudflare Pages, oppure lo stesso hosting di wolskidev.site.
+Carica `index.html`, `style.css`, `script.js` e la cartella `assets/` su un hosting statico qualsiasi: Netlify Drop, GitHub Pages, Cloudflare Pages, oppure lo stesso hosting di wolskidev.it.
 
